@@ -1,0 +1,14 @@
+C:\Users\Admin\Desktop\AP 25-26\OO Programmeren\ErAan\ErAan\bin\Debug\net8.0\ErAan.exe
+C:\Users\Admin\Desktop\AP 25-26\OO Programmeren\ErAan\ErAan\bin\Debug\net8.0\ErAan.deps.json
+C:\Users\Admin\Desktop\AP 25-26\OO Programmeren\ErAan\ErAan\bin\Debug\net8.0\ErAan.runtimeconfig.json
+C:\Users\Admin\Desktop\AP 25-26\OO Programmeren\ErAan\ErAan\bin\Debug\net8.0\ErAan.dll
+C:\Users\Admin\Desktop\AP 25-26\OO Programmeren\ErAan\ErAan\bin\Debug\net8.0\ErAan.pdb
+C:\Users\Admin\Desktop\AP 25-26\OO Programmeren\ErAan\ErAan\obj\Debug\net8.0\ErAan.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\AP 25-26\OO Programmeren\ErAan\ErAan\obj\Debug\net8.0\ErAan.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\AP 25-26\OO Programmeren\ErAan\ErAan\obj\Debug\net8.0\ErAan.AssemblyInfo.cs
+C:\Users\Admin\Desktop\AP 25-26\OO Programmeren\ErAan\ErAan\obj\Debug\net8.0\ErAan.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\AP 25-26\OO Programmeren\ErAan\ErAan\obj\Debug\net8.0\ErAan.dll
+C:\Users\Admin\Desktop\AP 25-26\OO Programmeren\ErAan\ErAan\obj\Debug\net8.0\refint\ErAan.dll
+C:\Users\Admin\Desktop\AP 25-26\OO Programmeren\ErAan\ErAan\obj\Debug\net8.0\ErAan.pdb
+C:\Users\Admin\Desktop\AP 25-26\OO Programmeren\ErAan\ErAan\obj\Debug\net8.0\ErAan.genruntimeconfig.cache
+C:\Users\Admin\Desktop\AP 25-26\OO Programmeren\ErAan\ErAan\obj\Debug\net8.0\ref\ErAan.dll

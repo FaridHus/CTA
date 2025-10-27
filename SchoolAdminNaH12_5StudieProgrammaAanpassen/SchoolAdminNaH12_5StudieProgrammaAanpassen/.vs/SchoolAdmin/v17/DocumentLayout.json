@@ -1,0 +1,106 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\AP 25-26\\OO Programmeren\\SchoolAdminNaH12_5StudieProgrammaAanpassen\\SchoolAdminNaH12_5StudieProgrammaAanpassen\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{77D83E9B-7CBC-4413-A370-21840CB17347}|SchoolAdmin\\SchoolAdmin.csproj|c:\\users\\admin\\desktop\\ap 25-26\\oo programmeren\\schooladminnah12_5studieprogrammaaanpassen\\schooladminnah12_5studieprogrammaaanpassen\\schooladmin\\studyprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77D83E9B-7CBC-4413-A370-21840CB17347}|SchoolAdmin\\SchoolAdmin.csproj|solutionrelative:schooladmin\\studyprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77D83E9B-7CBC-4413-A370-21840CB17347}|SchoolAdmin\\SchoolAdmin.csproj|c:\\users\\admin\\desktop\\ap 25-26\\oo programmeren\\schooladminnah12_5studieprogrammaaanpassen\\schooladminnah12_5studieprogrammaaanpassen\\schooladmin\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77D83E9B-7CBC-4413-A370-21840CB17347}|SchoolAdmin\\SchoolAdmin.csproj|solutionrelative:schooladmin\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77D83E9B-7CBC-4413-A370-21840CB17347}|SchoolAdmin\\SchoolAdmin.csproj|c:\\users\\admin\\desktop\\ap 25-26\\oo programmeren\\schooladminnah12_5studieprogrammaaanpassen\\schooladminnah12_5studieprogrammaaanpassen\\schooladmin\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77D83E9B-7CBC-4413-A370-21840CB17347}|SchoolAdmin\\SchoolAdmin.csproj|solutionrelative:schooladmin\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77D83E9B-7CBC-4413-A370-21840CB17347}|SchoolAdmin\\SchoolAdmin.csproj|c:\\users\\admin\\desktop\\ap 25-26\\oo programmeren\\schooladminnah12_5studieprogrammaaanpassen\\schooladminnah12_5studieprogrammaaanpassen\\schooladmin\\courseregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77D83E9B-7CBC-4413-A370-21840CB17347}|SchoolAdmin\\SchoolAdmin.csproj|solutionrelative:schooladmin\\courseregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77D83E9B-7CBC-4413-A370-21840CB17347}|SchoolAdmin\\SchoolAdmin.csproj|c:\\users\\admin\\desktop\\ap 25-26\\oo programmeren\\schooladminnah12_5studieprogrammaaanpassen\\schooladminnah12_5studieprogrammaaanpassen\\schooladmin\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77D83E9B-7CBC-4413-A370-21840CB17347}|SchoolAdmin\\SchoolAdmin.csproj|solutionrelative:schooladmin\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudyProgram.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\AP 25-26\\OO Programmeren\\SchoolAdminNaH12_5StudieProgrammaAanpassen\\SchoolAdminNaH12_5StudieProgrammaAanpassen\\SchoolAdmin\\StudyProgram.cs",
+              "RelativeDocumentMoniker": "SchoolAdmin\\StudyProgram.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\AP 25-26\\OO Programmeren\\SchoolAdminNaH12_5StudieProgrammaAanpassen\\SchoolAdminNaH12_5StudieProgrammaAanpassen\\SchoolAdmin\\StudyProgram.cs",
+              "RelativeToolTip": "SchoolAdmin\\StudyProgram.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAowF4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T12:04:30.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CourseRegistration.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\AP 25-26\\OO Programmeren\\SchoolAdminNaH12_5StudieProgrammaAanpassen\\SchoolAdminNaH12_5StudieProgrammaAanpassen\\SchoolAdmin\\CourseRegistration.cs",
+              "RelativeDocumentMoniker": "SchoolAdmin\\CourseRegistration.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\AP 25-26\\OO Programmeren\\SchoolAdminNaH12_5StudieProgrammaAanpassen\\SchoolAdminNaH12_5StudieProgrammaAanpassen\\SchoolAdmin\\CourseRegistration.cs",
+              "RelativeToolTip": "SchoolAdmin\\CourseRegistration.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAAAIwAkAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T12:04:30.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\AP 25-26\\OO Programmeren\\SchoolAdminNaH12_5StudieProgrammaAanpassen\\SchoolAdminNaH12_5StudieProgrammaAanpassen\\SchoolAdmin\\Program.cs",
+              "RelativeDocumentMoniker": "SchoolAdmin\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\AP 25-26\\OO Programmeren\\SchoolAdminNaH12_5StudieProgrammaAanpassen\\SchoolAdminNaH12_5StudieProgrammaAanpassen\\SchoolAdmin\\Program.cs",
+              "RelativeToolTip": "SchoolAdmin\\Program.cs",
+              "ViewState": "AQIAAFYAAAAAAAAAAAAvwBEAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T12:04:30.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\AP 25-26\\OO Programmeren\\SchoolAdminNaH12_5StudieProgrammaAanpassen\\SchoolAdminNaH12_5StudieProgrammaAanpassen\\SchoolAdmin\\Course.cs",
+              "RelativeDocumentMoniker": "SchoolAdmin\\Course.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\AP 25-26\\OO Programmeren\\SchoolAdminNaH12_5StudieProgrammaAanpassen\\SchoolAdminNaH12_5StudieProgrammaAanpassen\\SchoolAdmin\\Course.cs",
+              "RelativeToolTip": "SchoolAdmin\\Course.cs",
+              "ViewState": "AQIAAC0AAAAAAAAAAAAAADYAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T12:04:30.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\AP 25-26\\OO Programmeren\\SchoolAdminNaH12_5StudieProgrammaAanpassen\\SchoolAdminNaH12_5StudieProgrammaAanpassen\\SchoolAdmin\\Student.cs",
+              "RelativeDocumentMoniker": "SchoolAdmin\\Student.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\AP 25-26\\OO Programmeren\\SchoolAdminNaH12_5StudieProgrammaAanpassen\\SchoolAdminNaH12_5StudieProgrammaAanpassen\\SchoolAdmin\\Student.cs",
+              "RelativeToolTip": "SchoolAdmin\\Student.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T12:04:30.081Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
