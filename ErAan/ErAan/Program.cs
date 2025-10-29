@@ -16,13 +16,13 @@ namespace ErAan
 
             s1.Birthdate = new DateTime(2000, 06, 01);
             s2.Birthdate = new DateTime(1998, 01, 01);
-
+            
             s1.StudentNumber = 1;
             s2.StudentNumber = 2;
 
-            s1.RegisterForCourse("programmeren");
-            s1.RegisterForCourse("Databanken");
-            s2.RegisterForCourse("Communicatie");
+            s1.RegisterForCourse("porgrammeren")
+            s2.RegisterForCourse("Databanken")
+
 
             Console.WriteLine("Wat wil je doen? \n1. Demonstreer studenten uitvoeren \n:");
             int choice = Convert.ToInt32(Console.ReadLine());

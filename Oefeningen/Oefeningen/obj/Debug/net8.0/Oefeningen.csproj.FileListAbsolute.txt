@@ -1,0 +1,16 @@
+C:\Users\ferid\Desktop\AP 26-26\OO Porgrammeren\CTA\Oefeningen\Oefeningen\bin\Debug\net8.0\Oefeningen.exe
+C:\Users\ferid\Desktop\AP 26-26\OO Porgrammeren\CTA\Oefeningen\Oefeningen\bin\Debug\net8.0\Oefeningen.deps.json
+C:\Users\ferid\Desktop\AP 26-26\OO Porgrammeren\CTA\Oefeningen\Oefeningen\bin\Debug\net8.0\Oefeningen.runtimeconfig.json
+C:\Users\ferid\Desktop\AP 26-26\OO Porgrammeren\CTA\Oefeningen\Oefeningen\bin\Debug\net8.0\Oefeningen.dll
+C:\Users\ferid\Desktop\AP 26-26\OO Porgrammeren\CTA\Oefeningen\Oefeningen\bin\Debug\net8.0\Oefeningen.pdb
+C:\Users\ferid\Desktop\AP 26-26\OO Porgrammeren\CTA\Oefeningen\Oefeningen\obj\Debug\net8.0\Oefeningen.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ferid\Desktop\AP 26-26\OO Porgrammeren\CTA\Oefeningen\Oefeningen\obj\Debug\net8.0\Oefeningen.AssemblyInfoInputs.cache
+C:\Users\ferid\Desktop\AP 26-26\OO Porgrammeren\CTA\Oefeningen\Oefeningen\obj\Debug\net8.0\Oefeningen.AssemblyInfo.cs
+C:\Users\ferid\Desktop\AP 26-26\OO Porgrammeren\CTA\Oefeningen\Oefeningen\obj\Debug\net8.0\Oefeningen.csproj.CoreCompileInputs.cache
+C:\Users\ferid\Desktop\AP 26-26\OO Porgrammeren\CTA\Oefeningen\Oefeningen\obj\Debug\net8.0\Oefeningen.sourcelink.json
+C:\Users\ferid\Desktop\AP 26-26\OO Porgrammeren\CTA\Oefeningen\Oefeningen\obj\Debug\net8.0\Oefeningen.dll
+C:\Users\ferid\Desktop\AP 26-26\OO Porgrammeren\CTA\Oefeningen\Oefeningen\obj\Debug\net8.0\refint\Oefeningen.dll
+C:\Users\ferid\Desktop\AP 26-26\OO Porgrammeren\CTA\Oefeningen\Oefeningen\obj\Debug\net8.0\Oefeningen.pdb
+C:\Users\ferid\Desktop\AP 26-26\OO Porgrammeren\CTA\Oefeningen\Oefeningen\obj\Debug\net8.0\Oefeningen.genruntimeconfig.cache
+C:\Users\ferid\Desktop\AP 26-26\OO Porgrammeren\CTA\Oefeningen\Oefeningen\obj\Debug\net8.0\ref\Oefeningen.dll
+C:\Users\ferid\Desktop\AP 26-26\OO Porgrammeren\CTA\Oefeningen\Oefeningen\bin\Debug\net8.0\personen.csv

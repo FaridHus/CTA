@@ -25,14 +25,16 @@ namespace ErAan
         }
         public void RegisterForCourse(string course)
         {
-            if (!courses.Contains(course))
+            if(!courses.Contains = course)
             {
-                courses.Add(course);
+
+                courses = course
             }
             else
             {
-                Console.WriteLine($"{course} is al toegevoegd.");
+                Console.WriteLine("Het is al toegevoegd");
             }
         }
+        
     }
 }

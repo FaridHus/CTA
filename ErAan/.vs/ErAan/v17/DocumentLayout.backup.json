@@ -1,14 +1,14 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\AP 25-26\\OO Programmeren\\ErAan\\",
+  "WorkspaceRootPath": "C:\\Users\\ferid\\Desktop\\AP 26-26\\OO Porgrammeren\\CTA\\ErAan\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{25BE6C11-E1C8-483F-8D4A-5F29AD69709A}|ErAan\\ErAan.csproj|c:\\users\\admin\\desktop\\ap 25-26\\oo programmeren\\eraan\\eraan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{25BE6C11-E1C8-483F-8D4A-5F29AD69709A}|ErAan\\ErAan.csproj|solutionrelative:eraan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ferid\\Desktop\\AP 26-26\\OO Porgrammeren\\CTA\\ErAan\\ErAan\\Student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ErAan\\Student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{25BE6C11-E1C8-483F-8D4A-5F29AD69709A}|ErAan\\ErAan.csproj|c:\\users\\admin\\desktop\\ap 25-26\\oo programmeren\\eraan\\eraan\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{25BE6C11-E1C8-483F-8D4A-5F29AD69709A}|ErAan\\ErAan.csproj|solutionrelative:eraan\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ferid\\Desktop\\AP 26-26\\OO Porgrammeren\\CTA\\ErAan\\ErAan\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ErAan\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,7 +18,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -26,26 +26,26 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Student.cs",
-              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\AP 25-26\\OO Programmeren\\ErAan\\ErAan\\Student.cs",
+              "DocumentMoniker": "C:\\Users\\ferid\\Desktop\\AP 26-26\\OO Porgrammeren\\CTA\\ErAan\\ErAan\\Student.cs",
               "RelativeDocumentMoniker": "ErAan\\Student.cs",
-              "ToolTip": "C:\\Users\\Admin\\Desktop\\AP 25-26\\OO Programmeren\\ErAan\\ErAan\\Student.cs",
+              "ToolTip": "C:\\Users\\ferid\\Desktop\\AP 26-26\\OO Porgrammeren\\CTA\\ErAan\\ErAan\\Student.cs",
               "RelativeToolTip": "ErAan\\Student.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAADwvyMAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-19T23:19:35.266Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\AP 25-26\\OO Programmeren\\ErAan\\ErAan\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\ferid\\Desktop\\AP 26-26\\OO Porgrammeren\\CTA\\ErAan\\ErAan\\Program.cs",
               "RelativeDocumentMoniker": "ErAan\\Program.cs",
-              "ToolTip": "C:\\Users\\Admin\\Desktop\\AP 25-26\\OO Programmeren\\ErAan\\ErAan\\Program.cs",
+              "ToolTip": "C:\\Users\\ferid\\Desktop\\AP 26-26\\OO Porgrammeren\\CTA\\ErAan\\ErAan\\Program.cs",
               "RelativeToolTip": "ErAan\\Program.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAswCIAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-19T23:18:55.433Z",
               "EditorCaption": ""
