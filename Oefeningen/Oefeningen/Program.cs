@@ -10,7 +10,8 @@ namespace Oefeningen
 
             for(int i = 0; i < test.Length; i++)
             {
-                Console.WriteLine(test[i]);
+                string[] kolommen = test[i].Split(',');
+                Console.WriteLine(kolommen[0]);
                 Console.WriteLine("----------------");
             }
         }
